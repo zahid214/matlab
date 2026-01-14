@@ -5,5 +5,5 @@ pip install click
 G:\stylegan3-main> pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128
 python -c "import torch; print(torch.cuda.is_available())"
 python train.py --outdir=G:\out --cfg=stylegan3-t --data=G:\Real-data\data-10-resized --gpus=1 --batch=8  --gamma=8.2
-
+# run using 8 GPUS
 python train.py --outdir=G:\out --cfg=stylegan3-t --data=G:\Real-data\data-10-resized --gpus=8 --batch=32 --gamma=8.2 --mirror=1
